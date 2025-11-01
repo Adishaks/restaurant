@@ -1,0 +1,277 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+/* navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.3rem 10%;
+    position: fixed;
+    width: 100%;
+    align-items: center;
+    top: 0;
+    left: 0;
+    background: rgba(247, 67, 67, 0.7);
+    backdrop-filter: blur(1px);
+    z-index: 1;
+}
+
+.logo {
+    font-size: 2rem;
+    text-decoration: none;
+    color: rgb(40, 40, 40);
+    font-weight: 700;
+}
+
+.navbar a {
+    font-size: 1rem;
+    color: rgb(40, 40, 40);
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 80px;
+}
+
+#check {
+    display: none;
+}
+
+.icons {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: rgb(40, 40, 40);
+    font-weight: 600;
+    position: absolute;
+    right: 5%;
+    display: none;
+}
+
+/* HOME SECTION */
+
+#home{
+    background-image: url('https://img.freepik.com/free-photo/top-view-fast-food-mix-mozzarella-sticks-club-sandwich-hamburger-mushroom-pizza-caesar-shrimp-salad-french-fries-ketchup-mayo-cheese-sauces-table_141793-3998.jpg?semt=ais_hybrid&w=740');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 950px;
+}
+
+.home-Content{
+    padding-top: 150px;
+    padding-left: 10%;
+    text-align: center;
+}
+ 
+#wel1{
+    font-size: 80px;
+    font-weight: 900;
+    margin-top: 20%;
+    margin-bottom: 0.5%;
+    color: rgb(12, 4, 4);
+ }
+
+ #wel2{
+    font-size: 50px;
+    color:rgb(21, 11, 11);
+ }
+
+ .btns{
+    /* display: flex;
+    justify-content: space-around; */
+    margin-top: 40px;
+ }
+
+ #btn1 a{
+        text-decoration: none;
+            color: rgb(255, 255, 255);
+
+ }
+
+ #btn1{
+    width: 150px;
+    height: 50px;
+    background-color: rgb(75, 10, 10);
+    color: white;
+    font-size: 20px;
+    font-weight: 800;
+    border-radius: 20px;
+ }
+
+ 
+ /* ABOUT SECTION*/
+
+#about {
+    margin: 20% 8% 10% 8%;
+    /*left right top bottom*/
+}
+
+.heading {
+    text-align: center;
+}
+
+.heading h1 {
+    font-size: 40px;
+}
+
+
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.about-image img {
+    width: 80%;
+}
+
+.about-details {
+    line-height: 1.6;
+    margin-top: 70px;
+}
+
+.about-details p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+ /*MENU SECTION*/
+ .menu {
+  /*padding:60px 60px 20px;*/
+  margin: 10% 8% 7% 8%;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.item {
+  background: #fff;
+  padding: 20px;
+  width: 300px;
+  height: 500px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.item img {
+  width: 100%;
+  height: 80%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/*CONTACT SECTION*/
+
+.contact{
+    margin: 20% 15% 17% 20%;
+    text-align: center;
+}
+
+.contact form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.contact button {
+  padding: 10px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #e60000;
+}
+
+footer {
+  background: #ee5135;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  padding-bottom: auto;
+}
+
+.up-arrow {
+    width: 50px;
+    height: 50px;
+    margin: 0px 20px;
+    /*border: 1px solid red;*/
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /*background-color: orange;*/
+}
+
+.up-arrow{
+     background-image: linear-gradient(to top right, rgb(251, 193, 86), rgb(247, 99, 13));
+    animation: shake 2s;
+    float: right;
+     margin-bottom: 30px;
+}
+/*media queries*/
+
+@media(max-width:1000px) {
+    .navbar {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: rgba(247, 67, 67, 0.7);
+        width: 100%;
+        display: none;
+    }
+
+    .navbar a {
+        display: block;
+        margin: 1rem 0px;
+        text-align: center;
+    }
+
+    .icons {
+        display: flex;
+    }
+
+    #cancel {
+        display: none;
+    }
+
+    #check:checked~.icons #menu {
+        display: none;
+    }
+
+    #check:checked~.icons #cancel {
+        display: block;
+    }
+
+    #check:checked~ .navbar{
+        display: block;
+    }
+
+
+}
